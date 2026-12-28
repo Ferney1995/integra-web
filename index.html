@@ -52,7 +52,7 @@ header.solido nav a:not(.btn){color:var(--tinta)}header.solido nav a:not(.btn):h
 .hero{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#06122E;overflow:hidden;padding:120px 0 0}
 .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero picture img{animation:zoom 18s ease-out both}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,10,30,.92) 0%,rgba(4,10,30,.78) 38%,rgba(4,10,30,.15) 72%,rgba(4,10,30,0) 100%),linear-gradient(0deg,rgba(4,10,30,.85) 0%,rgba(4,10,30,0) 35%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,10,30,.95) 0%,rgba(4,10,30,.88) 35%,rgba(4,10,30,.45) 62%,rgba(4,10,30,.1) 85%),linear-gradient(0deg,rgba(4,10,30,.9) 0%,rgba(4,10,30,0) 40%)}
 .hero .wrap{position:relative;z-index:1;width:100%}
 .txt{max-width:640px;padding-bottom:56px}
 .hero .chip{background:rgba(95,224,192,.16);color:var(--menta);border:1px solid rgba(95,224,192,.4)}
@@ -65,6 +65,7 @@ header.solido nav a:not(.btn){color:var(--tinta)}header.solido nav a:not(.btn):h
 .cifras{position:relative;z-index:1;border-top:1px solid rgba(255,255,255,.18);background:rgba(4,10,30,.45);backdrop-filter:blur(6px)}
 .cifras .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:22px;padding-bottom:22px}
 .cifras b{display:block;font:800 clamp(30px,3.4vw,42px)/1 'Baloo 2',sans-serif;color:#fff}
+.cifras b i{font-style:normal}
 .cifras b small{font-size:.55em;color:var(--menta);margin-left:2px}
 .cifras span{font-size:14px;color:#C3CCE0;display:block;margin-top:6px;line-height:1.4}
 .ap{animation:sube .9s ease-out both}.ap2{animation-delay:.15s}.ap3{animation-delay:.3s}.ap4{animation-delay:.45s}
@@ -167,9 +168,9 @@ footer a{color:#A9B1C4}
   </div>
   <div class="cifras">
     <div class="wrap">
-      <div><b><span class="cnt" data-n="500">500</span><small>+</small></b><span>ítems por declaración, con controles en cada paso</span></div>
-      <div><b><span class="cnt" data-n="2">2</span><small> revisiones</small></b><span>y listas de chequeo en cada operación</span></div>
-      <div><b><span class="cnt" data-n="1">1</span><small> aliado</small></b><span>del pedido a tu bodega, si tercerizas tu importación</span></div>
+      <div><b><i class="cnt" data-n="500">500</i><small>+</small></b><span>ítems por declaración, con controles en cada paso</span></div>
+      <div><b><i class="cnt" data-n="2">2</i><small> revisiones</small></b><span>y listas de chequeo en cada operación</span></div>
+      <div><b><i class="cnt" data-n="1">1</i><small> aliado</small></b><span>del pedido a tu bodega, si tercerizas tu importación</span></div>
     </div>
   </div>
 </section>
