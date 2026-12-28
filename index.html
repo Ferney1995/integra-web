@@ -195,6 +195,8 @@ section{padding:88px 0}
 .dato small{display:block;color:var(--gris);font-size:14px}
 .dato a,.dato span{font-weight:700;font-size:18px;overflow-wrap:anywhere;text-decoration:none}
 @media(max-width:900px){#contacto .wrap{grid-template-columns:minmax(0,1fr)}}
+.dato a.mail{white-space:nowrap;overflow-wrap:normal}
+@media(max-width:600px){.datos{padding:24px 18px}.dato a.mail{font-size:clamp(13px,4vw,18px)}}
 
 footer{background:var(--noche);color:#A9B1C4;padding:40px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
@@ -371,7 +373,7 @@ footer a{color:#A9B1C4}
       </div>
     </div>
     <div class="datos">
-      <div class="dato"><small>Correo</small><a href="mailto:ferney.montano@integracomext.com">ferney.montano@integracomext.com</a></div>
+      <div class="dato"><small>Correo</small><a class="mail" href="mailto:ferney.montano@integracomext.com">ferney.montano@integracomext.com</a></div>
       <div class="dato"><small>WhatsApp</small><a href="https://wa.me/573144130459">+57 314 413 0459</a></div>
       <div class="dato"><small>Redes</small><a href="https://www.linkedin.com/company/integra-consultorias-sas">LinkedIn</a> · <a href="https://www.instagram.com/integra_col">Instagram</a></div>
     </div>
