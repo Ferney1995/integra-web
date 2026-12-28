@@ -305,6 +305,7 @@ const fijo=()=>hd.classList.toggle('solido',scrollY>40);
 addEventListener('scroll',fijo,{passive:true});fijo();
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.querySelectorAll('.cnt').forEach(el=>{
+    if(+el.dataset.n<10)return;
     const n=+el.dataset.n,t0=performance.now(),d=1400;
     const step=t=>{const k=Math.min(1,(t-t0)/d);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};
     el.textContent='0';requestAnimationFrame(step);
