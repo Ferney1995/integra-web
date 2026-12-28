@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INTEGRA | Comercio exterior sin complicaciones</title>
-<meta name="claude:search" content="Sitio web de INTEGRA, empresa de comercio exterior de Cali, Colombia. Presenta sus servicios para agencias de aduanas (digitación de declaraciones, registros, auditoría) y para importadores (tercerización de toda la operación de importación), con fotos de puertos y oficinas en azul y menta. Es una landing page corporativa de una sola página.">
-<meta name="description" content="INTEGRA digita, audita y terceriza tu comercio exterior. Rapidez y precisión para agencias de aduanas e importadores en Colombia.">
+<meta name="claude:search" content="Sitio web de INTEGRA, empresa de comercio exterior. Presenta sus servicios para agencias de aduanas (digitación de declaraciones, registros, auditoría) y para importadores (tercerización de toda la operación de importación), con fotos de puertos y oficinas en azul y menta. Es una landing page corporativa de una sola página.">
+<meta name="description" content="INTEGRA digita, audita y terceriza tu comercio exterior. Rapidez y precisión para agencias de aduanas e importadores.">
 <link rel="icon" href="img/logo-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="img/puerto.webp">
+<link rel="preload" as="image" href="img/hero.webp" media="(min-width:761px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:760px)">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--azul:#003DE8;--azul2:#0021A8;--menta:#5FE0C0;--tinta:#1E2126;--gris:#5A6072;--claro:#F4F6FB;--chip:#EAF0FF;--noche:#0B0E14}
@@ -34,34 +35,43 @@ img{display:block;max-width:100%}
 .chip.osc{background:rgba(255,255,255,.14);color:#fff}
 
 /* encabezado */
-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #E3E8F2}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+header{position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s,box-shadow .3s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
 header img{height:32px;width:auto}
+header .l-azul{display:none}
 nav{display:flex;gap:26px;align-items:center}
-nav a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:15px}
-nav a:hover{color:var(--azul)}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--menta)}
 nav .btn{min-height:42px;padding:8px 20px;font-size:15px}
+header.solido{background:rgba(255,255,255,.97);box-shadow:0 1px 0 #E3E8F2,0 8px 24px rgba(16,24,50,.06)}
+header.solido .l-azul{display:block}header.solido .l-blanco{display:none}
+header.solido nav a:not(.btn){color:var(--tinta)}header.solido nav a:not(.btn):hover{color:var(--azul)}
 @media(max-width:860px){nav a:not(.btn){display:none}}
 
 /* portada */
-.hero{background:linear-gradient(180deg,#F4F6FB 0%,#fff 100%);padding:56px 0 72px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
-.hero h1{color:var(--tinta);font-size:clamp(36px,5vw,58px)}
-.hero h1 span{display:inline-block;background:var(--menta);color:var(--azul2);border-radius:999px;padding:0 20px;margin-top:8px}
-.hero p{max-width:560px;font-size:18px;margin:22px 0 30px;color:var(--gris)}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#06122E;overflow:hidden;padding:120px 0 0}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{animation:zoom 18s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,10,30,.92) 0%,rgba(4,10,30,.78) 38%,rgba(4,10,30,.15) 72%,rgba(4,10,30,0) 100%),linear-gradient(0deg,rgba(4,10,30,.85) 0%,rgba(4,10,30,0) 35%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.txt{max-width:640px;padding-bottom:56px}
+.hero .chip{background:rgba(95,224,192,.16);color:var(--menta);border:1px solid rgba(95,224,192,.4)}
+.hero h1{font-size:clamp(38px,5.6vw,72px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--menta)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#D7DEEE;margin:22px 0 32px;max-width:560px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
+.btn.borde{border:2px solid rgba(255,255,255,.75);color:#fff}.btn.borde:hover{background:rgba(255,255,255,.1)}
 .btn.linea{border:2px solid var(--azul);color:var(--azul)}.btn.linea:hover{background:var(--chip)}
-.visual{position:relative}
-.visual img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 75%;border-radius:28px;box-shadow:0 24px 48px rgba(16,24,50,.16)}
-.sello{position:absolute;left:-22px;bottom:28px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 12px 32px rgba(16,24,50,.16);display:flex;gap:12px;align-items:center;max-width:250px}
-.sello i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--menta);display:grid;place-items:center;color:var(--azul2);font-style:normal;font-weight:800}
-.sello b{display:block;font-size:15px;line-height:1.25}.sello small{color:var(--gris);font-size:13px}
-.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
-.cifras div{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 1px 2px rgba(16,24,50,.06),0 8px 24px rgba(16,24,50,.07)}
-.cifras b{display:block;font:800 26px/1.05 'Baloo 2',sans-serif;color:var(--azul)}
-.cifras span{font-size:13.5px;color:var(--gris);line-height:1.4;display:block;margin-top:4px}
-@media(max-width:900px){.hero{padding:32px 0 56px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.sello{left:12px;bottom:12px}}
-@media(max-width:560px){.cifras{grid-template-columns:minmax(0,1fr)}}
+.cifras{position:relative;z-index:1;border-top:1px solid rgba(255,255,255,.18);background:rgba(4,10,30,.45);backdrop-filter:blur(6px)}
+.cifras .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:22px;padding-bottom:22px}
+.cifras b{display:block;font:800 clamp(30px,3.4vw,42px)/1 'Baloo 2',sans-serif;color:#fff}
+.cifras b small{font-size:.55em;color:var(--menta);margin-left:2px}
+.cifras span{font-size:14px;color:#C3CCE0;display:block;margin-top:6px;line-height:1.4}
+.ap{animation:sube .9s ease-out both}.ap2{animation-delay:.15s}.ap3{animation-delay:.3s}.ap4{animation-delay:.45s}
+@keyframes sube{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.ap,.hero picture img{animation:none}}
+@media(max-width:760px){.hero::after{background:linear-gradient(0deg,rgba(4,10,30,.95) 0%,rgba(4,10,30,.75) 55%,rgba(4,10,30,.35) 100%)}.cifras .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.cifras .wrap div{display:flex;gap:14px;align-items:baseline}.cifras span{margin:0}.txt{padding-bottom:36px}}
 
 section{padding:88px 0}
 .cab{max-width:720px;margin-bottom:48px}
@@ -109,7 +119,7 @@ section{padding:88px 0}
 .r p{color:var(--gris);font-size:16px;margin-top:4px}
 
 /* contacto */
-#contacto{position:relative;color:#fff;background:var(--azul2) url(img/buque.webp) center/cover}
+#contacto{position:relative;color:#fff;background:var(--azul2) url(img/puerto-contacto.webp) center/cover}
 #contacto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,33,168,.92),rgba(0,61,232,.88))}
 #contacto .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
 #contacto .cab{margin:0}
@@ -129,7 +139,7 @@ footer a{color:#A9B1C4}
 
 <header>
   <div class="wrap">
-    <a href="#inicio" aria-label="INTEGRA, ir al inicio"><img src="img/logo-azul-sin-eslogan.png" alt="INTEGRA" width="115" height="32"></a>
+    <a href="#inicio" aria-label="INTEGRA, ir al inicio"><img class="l-blanco" src="img/logo-blanco-sin-eslogan.png" alt="INTEGRA" width="115" height="32"><img class="l-azul" src="img/logo-azul-sin-eslogan.png" alt="" width="115" height="32"></a>
     <nav>
       <a href="#agencias">Agencias de aduanas</a>
       <a href="#importadores">Importadores</a>
@@ -141,24 +151,25 @@ footer a{color:#A9B1C4}
 
 <main>
 <section class="hero" id="inicio">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/hero-m.webp">
+    <img src="img/hero.webp" alt="Buque de carga en puerto, visto desde arriba" width="1920" height="1078" fetchpriority="high">
+  </picture>
   <div class="wrap">
-    <div>
-      <span class="chip">Comercio exterior desde Cali, Colombia</span>
-      <h1>Tu comercio exterior, <span>rápido y sin errores</span></h1>
-      <p>Digitamos, auditamos y tercerizamos tu operación. Somos el aliado de agencias de aduanas e importadores para que cada trámite salga completo y a tiempo.</p>
-      <div class="acciones">
+    <div class="txt">
+      <h1 class="ap ap2">¿Cuánto te cuesta <em>un error</em> en una declaración?</h1>
+      <p class="ap ap3">Digitamos, auditamos y tercerizamos tu operación de comercio exterior con doble revisión, para que cada trámite salga completo y a tiempo.</p>
+      <div class="acciones ap ap4">
         <a class="btn menta" href="https://wa.me/573144130459?text=Hola%20INTEGRA%2C%20quiero%20agendar%20una%20reuni%C3%B3n">Agenda una reunión de 20 minutos</a>
-        <a class="btn linea" href="#agencias">Ver servicios</a>
-      </div>
-      <div class="cifras">
-        <div><b>1 a 500+</b><span>ítems por declaración, con controles en cada paso</span></div>
-        <div><b>Doble</b><span>revisión y listas de chequeo en cada operación</span></div>
-        <div><b>Del pedido</b><span>a tu bodega, si tercerizas tu importación</span></div>
+        <a class="btn borde" href="#agencias">Ver servicios</a>
       </div>
     </div>
-    <div class="visual">
-      <img src="img/puerto.webp" alt="Puerto con grúas y contenedores" width="1200" height="898" fetchpriority="high">
-      <div class="sello"><i>✓</i><div><b>Trámites listos y revisados</b><small>Para agencias e importadores</small></div></div>
+  </div>
+  <div class="cifras">
+    <div class="wrap">
+      <div><b><span class="cnt" data-n="500">500</span><small>+</small></b><span>ítems por declaración, con controles en cada paso</span></div>
+      <div><b><span class="cnt" data-n="2">2</span><small> revisiones</small></b><span>y listas de chequeo en cada operación</span></div>
+      <div><b><span class="cnt" data-n="1">1</span><small> aliado</small></b><span>del pedido a tu bodega, si tercerizas tu importación</span></div>
     </div>
   </div>
 </section>
@@ -230,7 +241,6 @@ footer a{color:#A9B1C4}
     <div class="datos">
       <div class="dato"><small>Correo</small><a href="mailto:ferney.montano@integracomext.com">ferney.montano@integracomext.com</a></div>
       <div class="dato"><small>WhatsApp</small><a href="https://wa.me/573144130459">+57 314 413 0459</a></div>
-      <div class="dato"><small>Ubicación</small><span>Cali, Valle del Cauca, Colombia</span></div>
       <div class="dato"><small>Redes</small><a href="https://www.linkedin.com/company/integra-consultorias-sas">LinkedIn</a> · <a href="https://www.instagram.com/integra_col">Instagram</a></div>
     </div>
   </div>
@@ -240,7 +250,7 @@ footer a{color:#A9B1C4}
 <footer>
   <div class="wrap">
     <img src="img/logo-blanco-sin-eslogan.png" alt="INTEGRA">
-    <span>© 2026 INTEGRA · Cali, Colombia</span>
+    <span>© 2026 INTEGRA · Comercio exterior sin complicaciones</span>
     <span>Fotos: <a href="https://www.pexels.com">Pexels</a></span>
   </div>
 </footer>
@@ -289,6 +299,16 @@ document.getElementById('razones').innerHTML=[
   ['lock','Confianza','Manejamos tu información con total reserva.'],
   ['grow','Flexibilidad','Crecemos con tu operación, sin que tengas que ampliar tu equipo fijo.']
 ].map(([k,t,p])=>'<div class="r"><div class="ico">'+svg(k)+'</div><div><b>'+t+'</b><p>'+p+'</p></div></div>').join('');
+const hd=document.querySelector('header');
+const fijo=()=>hd.classList.toggle('solido',scrollY>40);
+addEventListener('scroll',fijo,{passive:true});fijo();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('.cnt').forEach(el=>{
+    const n=+el.dataset.n,t0=performance.now(),d=1400;
+    const step=t=>{const k=Math.min(1,(t-t0)/d);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};
+    el.textContent='0';requestAnimationFrame(step);
+  });
+}
 }
 </script>
 </body>
