@@ -8,6 +8,8 @@
 <meta name="description" content="INTEGRA digita, audita y terceriza tu comercio exterior. Rapidez y precisión para agencias de aduanas e importadores en Colombia.">
 <link rel="icon" href="img/logo-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/puerto.webp">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--azul:#003DE8;--azul2:#0021A8;--menta:#5FE0C0;--tinta:#1E2126;--gris:#5A6072;--claro:#F4F6FB;--chip:#EAF0FF;--noche:#0B0E14}
@@ -32,29 +34,36 @@ img{display:block;max-width:100%}
 .chip.osc{background:rgba(255,255,255,.14);color:#fff}
 
 /* encabezado */
-header{position:sticky;top:0;z-index:10;background:var(--azul);box-shadow:0 2px 16px rgba(0,20,90,.25)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #E3E8F2}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-header img{height:34px;width:auto}
+header img{height:32px;width:auto}
 nav{display:flex;gap:26px;align-items:center}
-nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
-nav a:hover{color:var(--menta)}
+nav a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--azul)}
 nav .btn{min-height:42px;padding:8px 20px;font-size:15px}
 @media(max-width:860px){nav a:not(.btn){display:none}}
 
 /* portada */
-.hero{position:relative;color:#fff;background:var(--azul2) url(img/puerto.jpg) center/cover;padding:110px 0 120px}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(0,33,168,.96) 0%,rgba(0,61,232,.86) 48%,rgba(0,61,232,.35) 100%)}
-.hero .wrap{position:relative}
-.hero h1{max-width:760px}
-.hero h1 span{display:inline-block;background:var(--menta);color:var(--azul2);border-radius:999px;padding:0 22px;margin-top:8px}
-.hero p{max-width:600px;font-size:19px;margin:24px 0 34px;color:#E6ECFF}
-.acciones{display:flex;flex-wrap:wrap;gap:14px}
-.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:760px;margin-top:64px}
-.cifras div{border-top:2px solid rgba(255,255,255,.35);padding-top:14px}
-.cifras b{display:block;font:800 clamp(26px,3.4vw,38px)/1 'Baloo 2',sans-serif;color:var(--menta)}
-.cifras span{font-size:14px;color:#D8E1FF}
+.hero{background:linear-gradient(180deg,#F4F6FB 0%,#fff 100%);padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{color:var(--tinta);font-size:clamp(36px,5vw,58px)}
+.hero h1 span{display:inline-block;background:var(--menta);color:var(--azul2);border-radius:999px;padding:0 20px;margin-top:8px}
+.hero p{max-width:560px;font-size:18px;margin:22px 0 30px;color:var(--gris)}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.btn.linea{border:2px solid var(--azul);color:var(--azul)}.btn.linea:hover{background:var(--chip)}
+.visual{position:relative}
+.visual img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:28px;box-shadow:0 24px 48px rgba(16,24,50,.16)}
+.sello{position:absolute;left:-22px;bottom:28px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 12px 32px rgba(16,24,50,.16);display:flex;gap:12px;align-items:center;max-width:250px}
+.sello i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--menta);display:grid;place-items:center;color:var(--azul2);font-style:normal;font-weight:800}
+.sello b{display:block;font-size:15px;line-height:1.25}.sello small{color:var(--gris);font-size:13px}
+.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.cifras div{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 1px 2px rgba(16,24,50,.06),0 8px 24px rgba(16,24,50,.07)}
+.cifras b{display:block;font:800 26px/1.05 'Baloo 2',sans-serif;color:var(--azul)}
+.cifras span{font-size:13.5px;color:var(--gris);line-height:1.4;display:block;margin-top:4px}
+@media(max-width:900px){.hero{padding:32px 0 56px}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.sello{left:12px;bottom:12px}}
+@media(max-width:560px){.cifras{grid-template-columns:minmax(0,1fr)}}
 
-section{padding:96px 0}
+section{padding:88px 0}
 .cab{max-width:720px;margin-bottom:48px}
 .cab p{color:var(--gris);font-size:18px;margin-top:14px}
 
@@ -100,7 +109,7 @@ section{padding:96px 0}
 .r p{color:var(--gris);font-size:16px;margin-top:4px}
 
 /* contacto */
-#contacto{position:relative;color:#fff;background:var(--azul2) url(img/buque.jpg) center/cover}
+#contacto{position:relative;color:#fff;background:var(--azul2) url(img/buque.webp) center/cover}
 #contacto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,33,168,.92),rgba(0,61,232,.88))}
 #contacto .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
 #contacto .cab{margin:0}
@@ -120,7 +129,7 @@ footer a{color:#A9B1C4}
 
 <header>
   <div class="wrap">
-    <a href="#inicio" aria-label="INTEGRA, ir al inicio"><img src="img/logo-blanco-sin-eslogan.png" alt="INTEGRA"></a>
+    <a href="#inicio" aria-label="INTEGRA, ir al inicio"><img src="img/logo-azul-sin-eslogan.png" alt="INTEGRA" width="115" height="32"></a>
     <nav>
       <a href="#agencias">Agencias de aduanas</a>
       <a href="#importadores">Importadores</a>
@@ -133,17 +142,23 @@ footer a{color:#A9B1C4}
 <main>
 <section class="hero" id="inicio">
   <div class="wrap">
-    <span class="chip osc">Comercio exterior desde Cali, Colombia</span>
-    <h1>Tu comercio exterior, <span>rápido y sin errores</span></h1>
-    <p>Digitamos, auditamos y tercerizamos tu operación. Somos el aliado de agencias de aduanas e importadores para que cada trámite salga completo y a tiempo.</p>
-    <div class="acciones">
-      <a class="btn menta" href="https://wa.me/573144130459?text=Hola%20INTEGRA%2C%20quiero%20agendar%20una%20reuni%C3%B3n">Agenda una reunión de 20 minutos</a>
-      <a class="btn borde" href="#agencias">Conoce nuestros servicios</a>
+    <div>
+      <span class="chip">Comercio exterior desde Cali, Colombia</span>
+      <h1>Tu comercio exterior, <span>rápido y sin errores</span></h1>
+      <p>Digitamos, auditamos y tercerizamos tu operación. Somos el aliado de agencias de aduanas e importadores para que cada trámite salga completo y a tiempo.</p>
+      <div class="acciones">
+        <a class="btn menta" href="https://wa.me/573144130459?text=Hola%20INTEGRA%2C%20quiero%20agendar%20una%20reuni%C3%B3n">Agenda una reunión de 20 minutos</a>
+        <a class="btn linea" href="#agencias">Conoce nuestros servicios</a>
+      </div>
+      <div class="cifras">
+        <div><b>1 a 500+</b><span>ítems por declaración, con controles en cada paso</span></div>
+        <div><b>Doble</b><span>revisión y listas de chequeo en cada operación</span></div>
+        <div><b>Del pedido</b><span>a tu bodega, si tercerizas tu importación</span></div>
+      </div>
     </div>
-    <div class="cifras">
-      <div><b>1 a 500+</b><span>ítems por declaración, con controles en cada paso</span></div>
-      <div><b>Doble</b><span>revisión y listas de chequeo en cada operación</span></div>
-      <div><b>De principio a fin</b><span>del pedido a tu bodega, si lo tercerizas</span></div>
+    <div class="visual">
+      <img src="img/puerto.webp" alt="Puerto con grúas y contenedores" width="1200" height="898" fetchpriority="high">
+      <div class="sello"><i>✓</i><div><b>Trámites listos y revisados</b><small>Para agencias e importadores</small></div></div>
     </div>
   </div>
 </section>
@@ -156,7 +171,7 @@ footer a{color:#A9B1C4}
       <p>Trabajamos en el software aduanero que ya usa tu agencia. Tú nos envías los documentos y nosotros entregamos el trámite listo y revisado.</p>
     </div>
     <div class="dos">
-      <div class="foto"><img src="img/equipo-documentos.jpg" alt="Equipo revisando documentos de importación" loading="lazy"></div>
+      <div class="foto"><img src="img/equipo-documentos.webp" alt="Equipo revisando documentos de importación" loading="lazy"></div>
       <div class="tarjetas" id="tAgencias"></div>
     </div>
   </div>
@@ -197,7 +212,7 @@ footer a{color:#A9B1C4}
       </div>
       <div class="razones" id="razones"></div>
     </div>
-    <div class="foto"><img src="img/oficina.jpg" alt="Profesional de INTEGRA revisando documentos" loading="lazy"></div>
+    <div class="foto"><img src="img/oficina.webp" alt="Profesional de INTEGRA revisando documentos" loading="lazy"></div>
   </div>
 </section>
 
