@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "2027-01-02-radiografia-feed",
+    "cuando": "2027-01-02T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-02_radiografia_feed.jpg",
+    "texto": "¿Sabes dónde se te va el tiempo en cada importación? 🔎\n\nEn INTEGRA hacemos una radiografía de tus procesos de comercio exterior: revisamos tu operación paso a paso, medimos tiempos y encontramos dónde se frena.\n\nTe entregamos un mapa claro de qué mejorar y qué se puede automatizar, para que tu equipo rinda más con el mismo esfuerzo.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #ComercioExterior #Importaciones #MejoraDeProcesos #AgenciasDeAduanas #Automatización",
+    "aprobado": "Ferney 2027-01-01 19:05 UTC"
+  },
+  {
+    "id": "2027-01-02-radiografia-historia",
+    "cuando": "2027-01-02T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-02_radiografia_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:05 UTC"
+  }
+]
