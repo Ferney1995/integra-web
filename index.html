@@ -214,6 +214,14 @@ img{display:block;max-width:100%}
 .chip{display:inline-block;background:var(--chip);color:var(--azul2);font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px;margin-bottom:16px}
 .chip.osc{background:rgba(255,255,255,.14);color:#fff}
 
+/* noticias */
+#noticias{background:var(--claro)}
+.noticias .t{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--tinta);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.noticias .t:hover,.mov .noticias .t.rv.in:hover{transform:translateY(-6px);box-shadow:0 1px 2px rgba(16,24,50,.06),0 24px 48px rgba(16,24,50,.14)}
+.noticias small{color:var(--azul2);background:var(--chip);align-self:flex-start;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.noticias h3{font-size:22px}
+.noticias p{color:var(--gris);font-size:15.5px}
+.noticias span{margin-top:auto;color:var(--azul);font-weight:700;font-size:15px}
 /* encabezado */
 header{position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s,box-shadow .3s}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
@@ -548,6 +556,7 @@ header.solido{background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px)
       <a href="#agencias">Agencias de aduanas</a>
       <a href="#importadores">Importadores</a>
       <a href="#porque">Por qué INTEGRA</a>
+      <a href="blog/">Blog</a>
       <a class="btn menta" href="#contacto">Contáctanos</a>
     </nav>
   </div>
@@ -709,6 +718,22 @@ header.solido{background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px)
       <div class="razones" id="razones"><div class="r"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><div><b>Rapidez</b><p>Entregamos en tiempos cortos, también en trámites urgentes.</p></div></div><div class="r"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><div><b>Precisión</b><p>Doble revisión y listas de chequeo en cada operación.</p></div></div><div class="r"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div><b>Confianza</b><p>Manejamos tu información con total reserva.</p></div></div><div class="r"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><div><b>Flexibilidad</b><p>Crecemos con tu operación, sin que tengas que ampliar tu equipo fijo.</p></div></div></div>
     </div>
     <div class="foto"><img src="img/oficina.webp" alt="Profesional de INTEGRA revisando los documentos de una importación" width="900" height="600" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="noticias">
+  <div class="wrap">
+    <div class="cab">
+      <span class="chip">Blog</span>
+      <h2>Noticias de comercio exterior</h2>
+      <p>Lo más reciente de aduanas, importaciones y normas en Colombia, y lo que significa para tu operación.</p>
+    </div>
+    <div class="mas noticias">
+      <a class="t" href="blog/#certificados-origen-contingencia"><small>Aduanas</small><h3>Certificados de origen: la DIAN pasó a trámite manual</h3><p>Qué documentos presentar mientras dura la contingencia.</p><span>Leer nota</span></a>
+      <a class="t" href="blog/#plataformas-digitales-iva"><small>Normas</small><h3>Compras en plataformas digitales: qué cambia con la Ley 2646 de 2026</h3><p>IVA, umbral de USD 200 y el peso del origen.</p><span>Leer nota</span></a>
+      <a class="t" href="blog/#importaciones-octubre-2026"><small>Cifras</small><h3>Las importaciones crecieron 25,7 % en octubre</h3><p>Gas natural, maquinaria y China al frente.</p><span>Leer nota</span></a>
+    </div>
+    <div style="margin-top:32px"><a class="btn linea" href="blog/">Ver el blog</a></div>
   </div>
 </section>
 
