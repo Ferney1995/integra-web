@@ -32,5 +32,51 @@
     "tipo": "historia",
     "archivo": "redes/media/2027-01-02_radiografia_historia.jpg",
     "aprobado": "Ferney 2027-01-01 19:05 UTC"
+  },
+  {
+    "id": "2027-01-13-registros-feed",
+    "cuando": "2027-01-13T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-13_registros_feed.jpg",
+    "texto": "¿Tu agencia necesita registros de importación para hoy? ⏱️\n\nEn INTEGRA los dejamos listos en 4 horas hábiles, y si es urgente, en 2 horas.\n✅ Creación de productos en el sistema que usa tu agencia\n✅ Cada dato validado contra su soporte antes de entregarlo\n\nTu equipo se enfoca en sus clientes; nosotros, en que todo salga completo.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #AgenciasDeAduanas #RegistrosDeImportación #ComercioExterior #Aduanas",
+    "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
+  },
+  {
+    "id": "2027-01-13-registros-historia",
+    "cuando": "2027-01-13T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-13_registros_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
+  },
+  {
+    "id": "2027-01-27-auditoria-feed",
+    "cuando": "2027-01-27T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-27_auditoria_feed.jpg",
+    "texto": "¿Tu declaración cuadra con sus documentos? 🔍\n\nEn INTEGRA auditamos cada declaración contra sus soportes: factura comercial, documento de transporte, lista de empaque, certificado de origen, registros y vistos buenos.\n\nAsí encontramos la diferencia antes que el control, y tu operación sigue sin reprocesos.\n\n📩 Escríbenos y revisamos tus próximas operaciones: integracomext.com\n\n#INTEGRA #AuditoríaAduanera #AgenciasDeAduanas #ComercioExterior #Importaciones",
+    "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
+  },
+  {
+    "id": "2027-01-27-auditoria-historia",
+    "cuando": "2027-01-27T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-27_auditoria_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
   }
 ]
