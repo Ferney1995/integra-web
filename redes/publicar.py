@@ -32,6 +32,7 @@ COLA = os.path.join(RAIZ, "redes", "cola.json")
 HECHO = os.path.join(RAIZ, "redes", "publicado.json")
 TOKEN = os.environ.get("META_PAGE_TOKEN", "").strip()
 PRUEBA = "--prueba" in sys.argv  # no publica, solo muestra qué haría
+VERIFICAR = "--verificar" in sys.argv  # solo revisa la llave y la conexión, no publica
 
 
 class ErrorMeta(Exception):
@@ -179,7 +180,23 @@ def leer(ruta, defecto):
         return json.load(f)
 
 
+def verificar():
+    if not TOKEN:
+        print("Falta el secreto META_PAGE_TOKEN en GitHub.")
+        return 1
+    pagina = g("me", fields="id,name,instagram_business_account{id,username}")
+    ig = pagina.get("instagram_business_account") or {}
+    print(f"Llave OK. Página: {pagina.get('name')} ({pagina.get('id')})")
+    print(f"Instagram vinculado: {ig.get('username') or 'NINGUNO'} ({ig.get('id') or '-'})")
+    if ig.get("id"):
+        lim = g(f"{ig['id']}/content_publishing_limit", fields="quota_usage,config")
+        print(f"Cupo de Instagram usado en 24 h: {lim}")
+    return 0 if ig.get("id") else 1
+
+
 def main():
+    if VERIFICAR:
+        return verificar()
     cola = leer(COLA, [])
     hecho = leer(HECHO, {})
     ahora = datetime.now(timezone.utc)

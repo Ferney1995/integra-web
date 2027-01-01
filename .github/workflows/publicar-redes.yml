@@ -5,6 +5,12 @@ on:
     # Cada 30 minutos. GitHub puede demorar unos minutos en arrancar.
     - cron: "*/30 * * * *"
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar o verificar (verificar no publica nada)"
+        default: "verificar"
+        type: choice
+        options: [verificar, publicar]
 
 concurrency:
   group: publicar-redes
@@ -22,7 +28,12 @@ jobs:
       - name: Publicar lo que ya tocó
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-        run: python3 redes/publicar.py
+        run: |
+          if [ "${{ github.event.inputs.modo }}" = "verificar" ]; then
+            python3 redes/publicar.py --verificar
+          else
+            python3 redes/publicar.py
+          fi
       - name: Guardar registro de lo publicado
         if: always()
         run: |
