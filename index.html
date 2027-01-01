@@ -251,7 +251,7 @@ header.solido nav a:not(.btn){color:var(--tinta)}header.solido nav a:not(.btn):h
 .ap{animation:sube .9s ease-out both}.ap2{animation-delay:.15s}.ap3{animation-delay:.3s}.ap4{animation-delay:.45s}
 @keyframes sube{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
-@media(prefers-reduced-motion:reduce){.ap,.hero picture img{animation:none}}
+
 @media(max-width:760px){.hero::after{background:linear-gradient(0deg,rgba(4,10,30,.95) 0%,rgba(4,10,30,.75) 55%,rgba(4,10,30,.35) 100%)}.cifras .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.cifras .wrap div{display:flex;gap:14px;align-items:baseline}.cifras span{margin:0}.hero{height:auto;max-height:none;min-height:100svh}.txt{padding:40px 0}}
 
 section{padding:88px 0}
@@ -504,13 +504,13 @@ header.solido{background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px)
 #faq details[open] summary::after{transform:rotate(180deg)}
 
 @media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .app3d,.hero picture,.hero .txt{transform:none!important;opacity:1!important}
+  .mov .hero::before,.mov #contacto::after{animation:none}
+  .mov .cinta-pista{animation-duration:60s}
 }
 </style>
 </head>
 <body>
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("mov")</script>
+<script>document.documentElement.classList.add("mov")</script>
 <div id="progreso" aria-hidden="true"></div>
 
 <header>
