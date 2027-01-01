@@ -34,6 +34,75 @@
     "aprobado": "Ferney 2027-01-01 19:05 UTC"
   },
   {
+    "id": "2027-01-04_documentos-feed",
+    "cuando": "2027-01-04T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-04_documentos_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "¿Tu próxima importación ya tiene todos sus documentos en orden? 📄\n\nAntes de que la carga salga del origen, revisa que estén completos y que coincidan entre sí:\n✅ Factura comercial\n✅ Lista de empaque\n✅ Documento de transporte\n✅ Certificado de origen, si aplica\n\nUn dato distinto entre uno y otro puede frenar la carga en destino. En INTEGRA revisamos tus documentos antes de que se conviertan en un problema.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #Importaciones #ComercioExterior #Aduanas #DocumentosDeImportación"
+  },
+  {
+    "id": "2027-01-04_documentos-historia",
+    "cuando": "2027-01-04T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-04_documentos_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
+    "id": "2027-01-08_incoterms-feed",
+    "cuando": "2027-01-08T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-08_incoterms_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "¿Negocias tus compras en FOB o en CIF? 🚢\n\nEl incoterm define qué paga tu proveedor y qué pagas tú:\n🔹 FOB: el proveedor entrega la carga a bordo en el puerto de origen. Desde ahí, el flete y el seguro corren por tu cuenta.\n🔹 CIF: el proveedor paga el flete y un seguro hasta el puerto de destino, pero el riesgo pasa a ti desde que la carga se sube al buque en origen.\n\nElegir bien cambia tus costos y quién responde si algo pasa en el camino. En INTEGRA te ayudamos a compararlo antes de comprar.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #Incoterms #ComercioExterior #Importaciones #Logística"
+  },
+  {
+    "id": "2027-01-08_incoterms-historia",
+    "cuando": "2027-01-08T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-08_incoterms_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
+    "id": "2027-01-11_clasificacion-feed",
+    "cuando": "2027-01-11T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-11_clasificacion_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "La subpartida arancelaria no es un número más en la declaración. 📦\n\nDe ella dependen los tributos que pagas, los vistos buenos que necesitas y los requisitos que debe cumplir tu producto. Si queda mal asignada, pueden venir ajustes, demoras o sanciones.\n\nEn INTEGRA revisamos que la declaración cuadre con la descripción del producto y con sus documentos soporte, antes de que llegue el control.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #ClasificaciónArancelaria #Aduanas #ComercioExterior #AgenciasDeAduanas"
+  },
+  {
+    "id": "2027-01-11_clasificacion-historia",
+    "cuando": "2027-01-11T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-11_clasificacion_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
     "id": "2027-01-13-registros-feed",
     "cuando": "2027-01-13T10:00:00-05:00",
     "redes": [
@@ -57,6 +126,98 @@
     "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
   },
   {
+    "id": "2027-01-15_etiquetado-feed",
+    "cuando": "2027-01-15T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-15_etiquetado_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "La etiqueta también se revisa en la aduana. 🏷️\n\nMuchos productos deben cumplir reglamentos técnicos de etiquetado para poder nacionalizarse: idioma, datos del importador, composición, advertencias y más, según el producto.\n\nSi lo resuelves desde la compra con tu proveedor, evitas reetiquetar en el puerto y pagar más días de almacenamiento.\n\nEn INTEGRA te acompañamos en todo el proceso de importación, etiquetado incluido.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #Etiquetado #Importaciones #ComercioExterior #Pymes"
+  },
+  {
+    "id": "2027-01-15_etiquetado-historia",
+    "cuando": "2027-01-15T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-15_etiquetado_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
+    "id": "2027-01-18_automatizacion-feed",
+    "cuando": "2027-01-18T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-18_automatizacion_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "¿Cuántas horas a la semana se van en tareas que se repiten? ⏳\n\nCopiar datos de una factura, armar el mismo reporte cada lunes, cruzar documentos uno por uno…\n\nEn INTEGRA identificamos esas tareas en tu operación de comercio exterior y las automatizamos, para que tu equipo dedique su tiempo a lo que sí necesita criterio.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #Automatización #MejoraDeProcesos #ComercioExterior #AgenciasDeAduanas"
+  },
+  {
+    "id": "2027-01-18_automatizacion-historia",
+    "cuando": "2027-01-18T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-18_automatizacion_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
+    "id": "2027-01-22_valor-feed",
+    "cuando": "2027-01-22T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-22_valor_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "El precio de la factura es solo el punto de partida. 🧾\n\nPara calcular el valor en aduana también pueden sumarse el flete, el seguro y otros gastos relacionados con la compra, según el caso. Si algo se queda por fuera, la autoridad puede ajustar el valor después.\n\nEn INTEGRA revisamos que la declaración de valor cuadre con la factura y con todos sus soportes.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #ValorEnAduana #Aduanas #ComercioExterior #Importaciones"
+  },
+  {
+    "id": "2027-01-22_valor-historia",
+    "cuando": "2027-01-22T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-22_valor_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
+    "id": "2027-01-25_origen-feed",
+    "cuando": "2027-01-25T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-25_origen_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "¿Estás aprovechando los acuerdos comerciales en tus importaciones? 🌎\n\nSi tu producto viene de un país con el que hay un acuerdo vigente, podrías pagar un arancel menor o incluso cero. Para eso, el certificado de origen tiene que estar bien emitido y coincidir con la factura y con el producto.\n\nEn INTEGRA lo revisamos junto con el resto de tus documentos para que no pierdas ese beneficio.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #CertificadoDeOrigen #AcuerdosComerciales #ComercioExterior #Importaciones"
+  },
+  {
+    "id": "2027-01-25_origen-historia",
+    "cuando": "2027-01-25T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-25_origen_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
+  },
+  {
     "id": "2027-01-27-auditoria-feed",
     "cuando": "2027-01-27T10:00:00-05:00",
     "redes": [
@@ -78,5 +239,28 @@
     "tipo": "historia",
     "archivo": "redes/media/2027-01-27_auditoria_historia.jpg",
     "aprobado": "Ferney 2027-01-01 19:14 UTC (pasar de Metricool)"
+  },
+  {
+    "id": "2027-01-29_indicadores-feed",
+    "cuando": "2027-01-29T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "imagen",
+    "archivo": "redes/media/2027-01-29_indicadores_feed.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC",
+    "texto": "¿Sabes cuánto te cuesta, en tiempo y en dinero, cada importación? 📊\n\nTres cifras te dicen mucho de tu operación:\n1️⃣ Tiempo desde la llegada hasta la liberación\n2️⃣ Costo total por importación\n3️⃣ Cuántos trámites se repiten por errores\n\nCon la radiografía de procesos de INTEGRA las medimos contigo y te mostramos dónde mejorar.\n\n📩 Escríbenos por mensaje directo o en integracomext.com\n\n#INTEGRA #MejoraDeProcesos #Indicadores #ComercioExterior #Importaciones"
+  },
+  {
+    "id": "2027-01-29_indicadores-historia",
+    "cuando": "2027-01-29T10:00:00-05:00",
+    "redes": [
+      "facebook",
+      "instagram"
+    ],
+    "tipo": "historia",
+    "archivo": "redes/media/2027-01-29_indicadores_historia.jpg",
+    "aprobado": "Ferney 2027-01-01 19:43 UTC"
   }
 ]
