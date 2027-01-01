@@ -215,6 +215,18 @@ def verificar():
     pagina, ig = conectar()
     print(f"Llave OK. Página: {pagina.get('name')} ({pagina.get('id')})")
     print(f"Instagram vinculado: {ig.get('username') or 'NINGUNO'} ({ig.get('id') or '-'})")
+    cola = leer(COLA, [])
+    hecho = leer(HECHO, {})
+    for e in cola:
+        for ruta in filter(None, [e.get("archivo"), e.get("portada")]):
+            if all(f"{e['id']}|{r}" in hecho for r in e.get("redes", [])):
+                continue
+            try:
+                req = urllib.request.Request(url_publica(ruta), method="HEAD")
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    print(f"Archivo en línea ({r.status}, {r.headers.get('Content-Type')}): {ruta}")
+            except Exception as err:
+                print(f"FALTA EN LÍNEA: {ruta} ({err})")
     if ig.get("id"):
         lim = g(f"{ig['id']}/content_publishing_limit", fields="quota_usage,config")
         print(f"Cupo de Instagram usado en 24 h: {lim}")

@@ -2,8 +2,8 @@ name: Publicar en redes (Facebook e Instagram)
 
 on:
   schedule:
-    # Cada 30 minutos. GitHub puede demorar unos minutos en arrancar.
-    - cron: "*/30 * * * *"
+    # Dos veces por hora, en minutos poco congestionados (GitHub puede demorar unos minutos).
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       modo:
