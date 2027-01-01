@@ -477,6 +477,7 @@ header.solido{background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(16px)
 #appSeg{overflow:visible;transform-style:preserve-3d;transform-origin:50% 60%;transform:rotateY(calc(-16deg + var(--ty,0deg))) rotateX(calc(8deg + var(--e,0deg) + var(--tx,0deg))) rotateZ(-1deg) scale(var(--s,1));box-shadow:0 1px 2px rgba(16,24,50,.08),-34px 54px 90px rgba(3,10,40,.5)}
 #appSeg .barra{border-radius:20px 20px 0 0}
 .seg .escena .nota{margin-top:46px}
+@media(min-width:761px){.seg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.seg .escena{width:100%;max-width:440px;justify-self:center}}
 #appSeg::before,#appSeg::after{content:"";position:absolute;inset:0;border-radius:20px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);pointer-events:none}
 #appSeg::before{transform:translate3d(22px,22px,-50px)}
 #appSeg::after{transform:translate3d(44px,44px,-100px);background:rgba(255,255,255,.06)}
