@@ -1,0 +1,35 @@
+name: Publicar en redes (Facebook e Instagram)
+
+on:
+  schedule:
+    # Cada 30 minutos. GitHub puede demorar unos minutos en arrancar.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: publicar-redes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar lo que ya tocó
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 redes/publicar.py
+      - name: Guardar registro de lo publicado
+        if: always()
+        run: |
+          if ! git diff --quiet redes/publicado.json; then
+            git config user.name "integra-publicador"
+            git config user.email "integra-publicador@users.noreply.github.com"
+            git add redes/publicado.json
+            git commit -m "Registro de publicaciones en redes"
+            git push
+          fi
