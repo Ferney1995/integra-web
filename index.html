@@ -864,7 +864,7 @@ const hoja=(titulo,final)=>{
   const c=document.createElement('canvas');c.width=512;c.height=680;const g=c.getContext('2d');
   g.fillStyle='#ffffff';g.fillRect(0,0,512,680);
   g.fillStyle=final?'#003DE8':'#0021A8';g.fillRect(0,0,512,final?130:92);
-  g.fillStyle='#ffffff';g.font='800 '+(final?36:34)+'px "Baloo 2", sans-serif';g.fillText(titulo,30,final?74:60);
+  g.fillStyle='#ffffff';g.font='800 '+(final?32:32)+'px "Baloo 2", sans-serif';g.fillText(titulo,30,final?74:60);
   if(final){g.font='600 22px Inter, sans-serif';g.fillStyle='#CFE0FF';g.fillText('DIM · DAV · doble revisión',30,112)}
   for(let i=0;i<9;i++){const y=(final?168:128)+i*50;g.fillStyle='#F1F4FA';g.fillRect(30,y,452,32);g.fillStyle='#C3CDE3';g.fillRect(44,y+11,110+(i*53)%150,10);g.fillStyle='#D9E0EE';g.fillRect(300,y+11,50+(i*37)%70,10);
     if(final){g.fillStyle='#5FE0C0';g.beginPath();g.arc(458,y+16,10,0,7);g.fill()}}
