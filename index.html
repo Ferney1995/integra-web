@@ -311,8 +311,11 @@ section{padding:140px 0}
 .kpis div{background:var(--claro);border-radius:8px;padding:8px 10px}
 .kpis b{display:block;font:800 20px/1.1 'Baloo 2',sans-serif;color:var(--azul)}
 .kpis span{font-size:11px;color:var(--gris)}
-.tabla{overflow-x:auto}
-.tabla table{width:100%;border-collapse:collapse;min-width:430px}
+.tabla{overflow:hidden;container-type:inline-size}
+.tabla table{width:100%;border-collapse:collapse;table-layout:fixed}
+.tabla td:nth-child(2){overflow:hidden;text-overflow:ellipsis}
+.tabla th:nth-child(1),.tabla td:nth-child(1){width:22%}.tabla th:nth-child(2){width:auto}
+@container (max-width:470px){.tabla th:nth-child(3),.tabla td:nth-child(3),.tabla th:nth-child(4),.tabla td:nth-child(4){display:none}}
 .tabla th{text-align:left;font-size:11px;color:var(--gris);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--linea)}
 .tabla td{padding:7px 8px;border-bottom:1px solid #F0F2F7;font-size:12px;white-space:nowrap}
 .tabla tr{transition:opacity .4s,transform .4s}
