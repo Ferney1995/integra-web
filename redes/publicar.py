@@ -31,6 +31,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLA = os.path.join(RAIZ, "redes", "cola.json")
 HECHO = os.path.join(RAIZ, "redes", "publicado.json")
 TOKEN = os.environ.get("META_PAGE_TOKEN", "").strip()
+PAGINA_ID = os.environ.get("META_PAGE_ID", "563955706808967")
 PRUEBA = "--prueba" in sys.argv  # no publica, solo muestra qué haría
 VERIFICAR = "--verificar" in sys.argv  # solo revisa la llave y la conexión, no publica
 
@@ -69,6 +70,33 @@ def g(ruta, **datos):
 
 def p(ruta, **datos):
     return llamar("POST", f"{GRAPH}/{ruta}", datos)
+
+
+def conectar():
+    """Devuelve (pagina, ig). Si la llave guardada es de usuario y no de página,
+    saca la llave de la página en memoria (sin mostrarla) y avisa."""
+    global TOKEN
+    yo = g("me", fields="id,name")
+    es_pagina = True
+    try:
+        pagina = g("me", fields="id,name,instagram_business_account{id,username}")
+    except ErrorMeta as err:
+        if "nonexisting field" not in str(err):
+            raise
+        es_pagina = False
+    if not es_pagina:
+        info = g("debug_token", input_token=TOKEN).get("data", {})
+        vence = info.get("expires_at") or 0
+        txt = "nunca" if vence == 0 else datetime.fromtimestamp(vence, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        print(f"AVISO: la llave guardada es de USUARIO ({yo.get('name')}), no de la página. Vence: {txt}.")
+        cuentas = g("me/accounts", fields="id,name,access_token").get("data", [])
+        elegida = next((c for c in cuentas if c["id"] == PAGINA_ID), cuentas[0] if len(cuentas) == 1 else None)
+        if not elegida:
+            raise ErrorMeta(f"No encontré la página {PAGINA_ID} entre las páginas de la llave")
+        TOKEN = elegida["access_token"]
+        print(f"::add-mask::{TOKEN}")
+        pagina = g("me", fields="id,name,instagram_business_account{id,username}")
+    return pagina, (pagina.get("instagram_business_account") or {})
 
 
 def url_publica(ruta):
@@ -184,8 +212,7 @@ def verificar():
     if not TOKEN:
         print("Falta el secreto META_PAGE_TOKEN en GitHub.")
         return 1
-    pagina = g("me", fields="id,name,instagram_business_account{id,username}")
-    ig = pagina.get("instagram_business_account") or {}
+    pagina, ig = conectar()
     print(f"Llave OK. Página: {pagina.get('name')} ({pagina.get('id')})")
     print(f"Instagram vinculado: {ig.get('username') or 'NINGUNO'} ({ig.get('id') or '-'})")
     if ig.get("id"):
@@ -214,10 +241,10 @@ def main():
         print("Falta el secreto META_PAGE_TOKEN en GitHub.")
         return 1
 
-    pagina = g("me", fields="id,name,instagram_business_account{id,username}")
+    pagina, igc = conectar()
     pid = pagina["id"]
-    ig = (pagina.get("instagram_business_account") or {}).get("id")
-    print(f"Página: {pagina.get('name')} | Instagram: {(pagina.get('instagram_business_account') or {}).get('username')}")
+    ig = igc.get("id")
+    print(f"Página: {pagina.get('name')} | Instagram: {igc.get('username')}")
 
     fallos = 0
     for e, red, clave in pendientes:
